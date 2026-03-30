@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7703188963354219082
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1750950444647264479, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.12142451
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750950444647264479, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.5259639
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750950444647264479, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.0048757186
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750950444647264479, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750950444647264479, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750950444647264479, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750950444647264479, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750950444647264479, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750950444647264479, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750950444647264479, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7332375346181252826, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
+      propertyPath: m_Name
+      value: Slime Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 55d548327d9eead40ba263be6b7bc2e8, type: 3}
